@@ -8,5 +8,7 @@ Currently only the following commands are implemented...
 
 N.B. The `spawn` command is not implemented; it is assumed that you are connected to a host before you launch the mini-Expect script.
 
-Variables, timeouts, conditions, and all other Expect features not listed above are not supported.
+Literal strings must be enclosed in double-quotes (`"`) which are not sent to or expected from the host.
+
+Variables, timeouts, conditions, escape characters (other than `\n`), and all other Expect features not listed above are not supported.
 
