@@ -1,0 +1,12 @@
+DasherG supports a limited subset of the [Expect](https://en.wikipedia.org/wiki/Expect) scripting language for automating certain types of task on the system to which the terminal emulator is connected.
+
+Currently only the following commands are implemented...
+ * `#` the line is treated as a comment, must be 1st character on line
+ * `expect "literal-string"` swallow all responses from the host until "literal-string" is recieved
+ * `send "literal-string"` send the "literal-string" to the host, `\n` is sent as newline
+ * `exit` signals the end of the script, interaction is returned to the operator (end of script has the same effect)
+
+N.B. The `spawn` command is not implemented; it is assumed that you are connected to a host before you launch the mini-Expect script.
+
+Variables, timeouts, conditions, and all other Expect features not listed above are not supported.
+
