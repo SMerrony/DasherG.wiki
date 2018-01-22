@@ -12,3 +12,6 @@ Literal strings must be enclosed in double-quotes (`"`) which are not sent to or
 
 Variables, timeouts, conditions, escape characters (other than `\n`), and all other Expect features not listed above are not supported.
 
+BEWARE - this version of Expect is infinitely patient; if you make a mistake in your script, or the host does not respond as expected DasherG will hang and need to be terminated.
+
+
